@@ -1,0 +1,28 @@
+<div class="login">
+  <img [src]="monsterSrc" id="monster" alt="Monster" />
+  <form class="formulario" (ngSubmit)="onSubmit()">
+    <label>Usuario</label>
+    <input
+      type="text"
+      id="input-usuario"
+      placeholder="giovanni.developer@gmail.com"
+      autocomplete="off"
+      [(ngModel)]="usuario"
+      name="usuario"
+      (focus)="onUsuarioFocus()"
+      (blur)="onUsuarioBlur()"
+      (keyup)="onUsuarioKeyup()"
+    />
+    <label>Contraseña</label>
+    <input
+      type="password"
+      id="input-clave"
+      placeholder="*******"
+      [(ngModel)]="clave"
+      name="clave"
+      (focus)="onClaveFocus()"
+      (blur)="onClaveBlur()"
+    />
+    <button type="submit">Login</button>
+  </form>
+</div>
